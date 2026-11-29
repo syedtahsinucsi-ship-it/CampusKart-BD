@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#28292d" />
+    <title>Your orders — CampusKart BD</title>
+    <link rel="icon" href="/images/campuskart-scene-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="buyer-ui.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="marketplace.css">
+    <link rel="stylesheet" href="workspace-layout.css">
+    <link rel="stylesheet" href="scene-tokens.css">
+    <link rel="stylesheet" href="site-design.css">
+    <link rel="stylesheet" href="payment-demo.css">
+    <script src="common.js" defer></script>
+    <script src="market-interactions.js" defer></script>
+    <script src="returns-ui.js" defer></script>
+    <script src="payment-demo.js" defer></script>
+    <script src="buyer.js" defer></script>
+  </head>
+  <body class="buyer-page" data-page="orders">
+    <header id="site-header" class="site-header" data-scene-navigation></header>
+    <main class="container page-content">
+      <div class="page-heading">
+        <div>
+          <span class="overline">YOUR PURCHASES</span>
+          <h1>Your orders</h1>
+          <p class="muted">
+            See what is being prepared, ready for collection or delivered.
+            Your order status updates automatically.
+          </p>
+        </div>
+        <button class="button button-outline" id="refresh-orders" type="button">
+          ↻ Refresh
+        </button>
+      </div>
+      <div id="account-summary"></div>
+      <div id="orders-content"><div class="skeleton-state" role="status"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><p class="scene-sr">Loading your orders…</p></div></div>
+    </main>
+    <footer id="site-footer" class="site-footer"></footer>
+  </body>
+</html>

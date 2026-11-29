@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#28292d" />
+    <title>Seller dashboard — CampusKart BD</title>
+    <link rel="icon" href="/images/campuskart-scene-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="seller-dashboard.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="marketplace.css">
+    <link rel="stylesheet" href="workspace-layout.css">
+    <link rel="stylesheet" href="scene-tokens.css">
+    <link rel="stylesheet" href="site-design.css">
+    <script src="common.js" defer></script>
+    <script src="market-interactions.js" defer></script>
+    <script src="returns-ui.js" defer></script>
+    <script src="seller.js" defer></script>
+  </head>
+  <body class="seller-page">
+    <header id="site-header" class="site-header" data-scene-navigation></header>
+    <main class="container page-content">
+      <div class="page-heading workspace-heading">
+        <div>
+          <span class="overline">SELLER WORKSPACE</span>
+          <h1>Seller dashboard</h1>
+          <p class="muted">
+            Prepare orders, manage listings, and keep buyers informed.
+          </p>
+        </div>
+        <div class="workspace-heading-actions">
+          <a class="button button-outline" href="shop.html">View marketplace</a>
+          <a class="button button-outline" href="account.html">Your account</a>
+        </div>
+      </div>
+      <div class="workspace-delivery-note"><span class="workspace-access-badge">Seller access</span><span>Main Campus pickup</span><span>Home delivery</span></div>
+      <div id="seller-app" aria-live="polite">
+        <p class="muted">Opening your workspace…</p>
+      </div>
+    </main>
+    <footer id="site-footer" class="site-footer"></footer>
+    <dialog
+      id="seller-dialog"
+      class="workspace-dialog"
+      aria-labelledby="dialog-title"
+    ></dialog>
+  </body>
+</html>

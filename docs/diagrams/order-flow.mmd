@@ -1,0 +1,16 @@
+flowchart LR
+  pending["Pending<br/>Stock reserved"]
+  confirmed["Confirmed<br/>Seller accepted"]
+  processing["Processing<br/>Seller prepares"]
+  ready["Ready for Pickup<br/>Main Campus collection code"]
+  completed["Completed<br/>Fulfilment recorded"]
+  cancelled["Cancelled<br/>Reason + stock restored once"]
+  return["Refund request<br/>Seller response → admin decision"]
+  pending -->|"Accept"| confirmed
+  confirmed -->|"Prepare"| processing
+  processing -->|"Main Campus pickup ready"| ready
+  processing -->|"Home delivery completed"| completed
+  ready -->|"Complete / verify"| completed
+  pending -->|"Eligible cancellation"| cancelled
+  confirmed -->|"Reviewed request + reason"| cancelled
+  completed -->|"Issue reported"| return

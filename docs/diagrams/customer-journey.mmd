@@ -1,0 +1,18 @@
+flowchart TB
+  browse["Browse or search"]
+  listing["Open a listing"]
+  bag["Add to bag"]
+  member["Sign in as an approved member"]
+  delivery["Choose pickup or home delivery"]
+  payment["Review, choose payment and accept policy"]
+  confirmed["Place order and receive confirmation"]
+  tracking["Open order tracking"]
+  support["Message seller or request help"]
+  browse --> listing
+  listing --> bag
+  bag --> member
+  member --> delivery
+  delivery --> payment
+  payment --> confirmed
+  confirmed --> tracking
+  tracking -->|If needed| support

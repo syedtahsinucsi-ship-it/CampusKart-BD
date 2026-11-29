@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#28292d" />
+    <title>Administration — CampusKart BD</title>
+    <link rel="icon" href="/images/campuskart-scene-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="seller-dashboard.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="marketplace.css">
+    <link rel="stylesheet" href="workspace-layout.css">
+    <link rel="stylesheet" href="scene-tokens.css">
+    <link rel="stylesheet" href="site-design.css">
+    <script src="common.js" defer></script>
+    <script src="market-interactions.js" defer></script>
+    <script src="returns-ui.js" defer></script>
+    <script src="admin-tools.js" defer></script>
+    <script src="admin.js" defer></script>
+  </head>
+  <body class="admin-page">
+    <header id="site-header" class="site-header" data-scene-navigation></header>
+    <main class="container page-content">
+      <div class="page-heading">
+        <div>
+          <span class="overline">ADMINISTRATOR ACCESS</span>
+          <h1>Marketplace administration</h1>
+          <p class="muted">
+            Review members, sellers, and marketplace issues.
+          </p>
+        </div>
+        <a class="button button-outline" href="store-admin.html"
+          >Store operations</a
+        >
+      </div>
+      <div class="admin-layout">
+      <nav class="workspace-tabs admin-navigation" aria-label="Administration sections">
+        <span class="admin-nav-label">Reviews & access</span>
+        <button class="button button-primary" data-admin-tab="applications" aria-pressed="true">
+          Seller applications</button
+        ><button class="button button-outline" data-admin-tab="users" aria-pressed="false">
+          Members & access</button
+        ><button class="button button-outline" data-admin-tab="requests" aria-pressed="false">
+          Refunds & disputes</button
+        >
+        <span class="admin-nav-label">Catalogue</span>
+        <button class="button button-outline" data-admin-tab="categories">
+          Categories</button
+        ><button class="button button-outline" data-admin-tab="reviews">
+          Product reviews</button
+        ><button class="button button-outline" data-admin-tab="suppliers">
+          Suppliers & restocking
+        </button>
+        <span class="admin-nav-label">Marketplace settings</span>
+        <button class="button button-outline" data-admin-tab="settings">
+          Policies & messages</button
+        ><button class="button button-outline" data-admin-tab="audit">
+          Activity log
+        </button>
+      </nav>
+      <section
+        id="admin-content"
+        class="panel workspace-panel"
+        aria-live="polite"
+      >
+        Checking administrator access…
+      </section>
+      </div>
+    </main>
+    <footer id="site-footer" class="site-footer"></footer>
+  </body>
+</html>

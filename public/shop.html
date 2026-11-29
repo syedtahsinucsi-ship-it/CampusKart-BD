@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#28292d" />
+    <meta name="description" content="Buy and sell everyday essentials within the UCSI Bangladesh Campus community. Choose Main Campus pickup or home delivery." />
+    <title>Browse the marketplace | CampusKart BD</title>
+    <link rel="icon" href="/images/campuskart-scene-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="marketplace.css">
+    <link rel="stylesheet" href="scene-tokens.css">
+    <link rel="stylesheet" href="site-design.css">
+    <script src="common.js" defer></script>
+    <script src="market-interactions.js" defer></script>
+    <script src="buyer.js" defer></script>
+    <script src="storefront.js" defer></script>
+  </head>
+  <body data-page="shop">
+    <header id="site-header" class="site-header" data-scene-navigation></header>
+    <main id="main-content">
+      <section class="container catalogue-section" id="shop" aria-labelledby="shop-title">
+        <header class="catalogue-heading">
+          <p class="overline" id="shop-eyebrow">Campus marketplace</p>
+          <h1 id="shop-title">Browse the marketplace</h1>
+          <p id="shop-description">Find new and pre-owned essentials from campus sellers.</p>
+        </header>
+        <div id="categories" class="market-category-chips" role="group" aria-label="Quick product categories">
+          <button type="button" data-shop-category="" aria-pressed="true">All listings</button>
+          <button type="button" data-shop-category="Study essentials" aria-pressed="false">Study</button>
+          <button type="button" data-shop-category="Tech &amp; accessories" aria-pressed="false">Tech</button>
+          <button type="button" data-shop-category="Everyday carry" aria-pressed="false">Everyday carry</button>
+          <button type="button" data-shop-category="Bundles" aria-pressed="false">Bundles</button>
+        </div>
+        <div class="catalogue-layout">
+          <aside class="catalogue-sidebar" aria-label="Filter listings">
+            <details class="market-filter-details" id="catalogue-filters" open>
+              <summary><span>Filters <span id="active-filter-count" class="filter-count" hidden></span></span><span class="filter-chevron" aria-hidden="true">⌄</span></summary>
+              <div class="market-filter-panel">
+                <label class="filter-field">Category<select id="category-filter"><option value="">All categories</option></select></label>
+                <label class="filter-field">Condition<select id="condition-filter"><option value="">Any condition</option><option value="new">New</option><option value="like new">Like new</option><option value="used">Used</option><option value="refurbished">Refurbished</option></select></label>
+                <div class="catalogue-price">
+                  <label class="filter-field">Min. price (৳)<input id="price-min" type="number" min="0" placeholder="0" aria-label="Minimum price"></label>
+                  <label class="filter-field">Max. price (৳)<input id="price-max" type="number" min="0" placeholder="Any" aria-label="Maximum price"></label>
+                </div>
+                <label class="filter-field">Minimum rating<select id="rating-filter" aria-label="Minimum product rating"><option value="0">Any rating</option><option value="3">3 stars &amp; up</option><option value="4">4 stars &amp; up</option><option value="4.5">4.5 stars &amp; up</option></select></label>
+                <label class="filter-field">Fulfilment<select id="fulfilment-filter"><option value="">Any option</option><option value="pickup">Main Campus pickup</option><option value="delivery">Home delivery</option></select></label>
+                <label class="check-label stock-filter"><input id="stock-only" type="checkbox"> In stock only</label>
+                <button type="button" class="button button-outline reset-filters" data-clear-filters>Reset filters</button>
+              </div>
+            </details>
+          </aside>
+          <div class="catalogue-results">
+            <div class="market-shop-controls">
+              <label class="search-field"><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="Search these listings" aria-label="Search products"></label>
+              <select id="sort-products" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="rating">Highest rated</option><option value="newest">Newest listings</option><option value="popular">Most popular</option></select>
+            </div>
+            <div class="catalogue-results-bar">
+              <span class="count-label" id="product-count" role="status">Loading listings…</span>
+              <div class="catalogue-view" role="group" aria-label="Listing view">
+                <button type="button" data-catalogue-view="grid" aria-label="Grid view" aria-pressed="true"><span data-icon="grid"></span></button>
+                <button type="button" data-catalogue-view="list" aria-label="List view" aria-pressed="false"><span data-icon="list"></span></button>
+              </div>
+            </div>
+            <div id="applied-filters" class="applied-filters" role="group" aria-label="Applied filters" hidden></div>
+            <div id="product-grid" class="product-grid"><div class="skeleton-state" role="status"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><p class="scene-sr">Loading listings…</p></div></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="site-footer" class="site-footer"></footer>
+    <dialog id="product-dialog" class="product-dialog" aria-label="Product details"><button class="dialog-close icon-button" data-close-dialog aria-label="Close product details">×</button><div id="product-details"></div></dialog>
+  </body>
+</html>

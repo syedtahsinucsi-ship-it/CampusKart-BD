@@ -1,0 +1,20 @@
+flowchart LR
+  browser["Browser<br/>HTML · CSS · JavaScript"]
+  express["server.js<br/>Express · Helmet · rate limit"]
+  api["api.js<br/>Session + membership authorization"]
+  modules["auth.js · marketplace.js · returns.js<br/>Business workflows"]
+  services["services.js<br/>Stock · checkout · order state"]
+  database["database.js + migrations.js<br/>PGlite / PostgreSQL"]
+  smtp["Configured SMTP<br/>Identity + queued order email"]
+  browser -->|"JSON + cookie"| express
+  express -->|"Request/Response adapter"| api
+  api -->|"Protected routes"| modules
+  api -->|"Existing marketplace rules"| services
+  modules -->|"Parameterized SQL"| database
+  services -->|"Atomic transactions"| database
+  modules -->|"Mail transport"| smtp
+  queue["order-email.js + email_outbox<br/>Deduplication · bounded SMTP retry"]
+  backup["Private local PGlite backup<br/>Snapshot · retention · restore check"]
+  api -->|"Successful order events"| queue
+  queue -->|"SMTP acceptance / failure"| smtp
+  database -->|"Live local snapshot"| backup

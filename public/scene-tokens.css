@@ -1,0 +1,89 @@
+/* Colour, type and control tokens for the CampusKart scene. */
+@font-face {
+  font-family: Anton;
+  src: url("fonts/anton.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hind Siliguri";
+  src: url("fonts/hind-siliguri-bengali.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC;
+}
+:root {
+  color-scheme: dark;
+  --background: #28292d;
+  --surface: #34353b;
+  --elevated: #404149;
+  --inset: #2b2c32;
+  --footer: #202125;
+  --text: #fff1e7;
+  --muted: #ddd1cd;
+  --border: #6f6571;
+  --control-border: #98858b;
+  --accent: #f0baa8;
+  --accent-hover: #ffd5c7;
+  --accent-soft: #563f40;
+  --on-accent: #352722;
+  --highlight: #ffe0b9;
+  --positive: #c6e8d3;
+  --warning: #ffdfb4;
+  --warning-surface: #554337;
+  --danger: #ffc5c3;
+  --danger-surface: #553b42;
+  --info: #dddaf6;
+  --info-surface: #444356;
+  --photo-surface: #f0ede8;
+  --scene-study: #474a53;
+  --scene-tech: #56525c;
+  --scene-carry: #744c46;
+  --shadow: 0 12px 36px #15151a65;
+  --scene-display: Anton, "Hind Siliguri", "Arial Narrow", sans-serif;
+  --scene-body: "DM Sans", "Hind Siliguri", system-ui, sans-serif;
+  --scene-gutter: clamp(16px, 4vw, 64px);
+  --scene-fast: 180ms;
+  --scene-ease: cubic-bezier(.24,.74,.28,1);
+  --scene-header: 68px;
+}
+.scene-outline {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 1.1rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  color: var(--text);
+  background: transparent;
+  font: 700 .91rem/1 var(--scene-body);
+  transition: background-color var(--scene-fast), color var(--scene-fast);
+}
+.scene-outline:hover {
+  color: var(--on-accent);
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+.scene-outline:focus-visible, .scene-tabs > button:focus-visible,
+[data-scene-navigation] :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.scene-brackets { position: absolute; inset: 0; pointer-events: none; }
+.scene-brackets > span {
+  position: absolute;
+  width: clamp(12px, 1.65vw, 23px);
+  height: clamp(12px, 1.65vw, 23px);
+  color: currentColor;
+  border-color: currentColor;
+  border-style: solid;
+  border-width: 0;
+  opacity: .6;
+}
+.scene-brackets > span:nth-child(1) { top: 0; left: 0; border-top-width: 1px; border-left-width: 1px; }
+.scene-brackets > span:nth-child(2) { top: 0; right: 0; border-top-width: 1px; border-right-width: 1px; }
+.scene-brackets > span:nth-child(3) { bottom: 0; left: 0; border-bottom-width: 1px; border-left-width: 1px; }
+.scene-brackets > span:nth-child(4) { bottom: 0; right: 0; border-bottom-width: 1px; border-right-width: 1px; }
+@media (max-width: 550px) { :root { --scene-header: 61px; } }
+@media (prefers-reduced-motion: reduce) { .scene-outline { transition: none; } }

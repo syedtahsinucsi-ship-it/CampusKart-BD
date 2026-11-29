@@ -1,0 +1,23 @@
+flowchart LR
+  member["Approved campus member"]
+  apply["Submit seller application"]
+  review["Administrator reviews application"]
+  dashboard["Seller workspace"]
+  list["Create and edit listings"]
+  order["Open assigned seller order"]
+  prepare["Prepare items"]
+  pickup["Ready for pickup"]
+  verify["Verify collection code"]
+  delivery["Record delivery"]
+  done["Fulfilment completed"]
+  member --> apply
+  apply --> review
+  review -->|Approved| dashboard
+  dashboard -->|Listings| list
+  dashboard -->|Orders| order
+  order -->|Eligible order| prepare
+  prepare -->|Campus pickup| pickup
+  pickup --> verify
+  verify --> done
+  prepare -->|Home delivery| delivery
+  delivery --> done

@@ -1,0 +1,18 @@
+flowchart LR
+  signin["Administrator sign-in"]
+  panel["Protected administration"]
+  members["Review campus eligibility"]
+  seller["Review seller applications"]
+  cases["Review refund and dispute cases"]
+  tools["Moderate reviews and manage catalogue"]
+  decision["Record reason and decision"]
+  audit["Audit history and member updates"]
+  signin --> panel
+  panel --> members
+  panel --> seller
+  panel --> cases
+  panel --> tools
+  members --> decision
+  seller --> decision
+  cases --> decision
+  decision --> audit

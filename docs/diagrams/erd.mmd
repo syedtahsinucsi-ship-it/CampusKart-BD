@@ -1,0 +1,29 @@
+flowchart LR
+  users["users<br/>membership_status + seller_status"]
+  apps["seller_applications"]
+  products["products<br/>seller_id → users"]
+  carts["carts + cart_items"]
+  orders["orders<br/>user_id → users"]
+  suborders["seller_orders<br/>order_id + seller_id"]
+  items["order_items<br/>price snapshot + seller_order_id"]
+  payments["payments"]
+  refunds["refund_requests + refund_history"]
+  notices["notifications + audit_logs"]
+  users -->|"1 : 0..1"| apps
+  users -->|"Seller 1 : many"| products
+  users -->|"1 : 0..1 cart"| carts
+  users -->|"Buyer 1 : many"| orders
+  orders -->|"1 : many"| suborders
+  suborders -->|"1 : many"| items
+  products -->|"1 : many"| items
+  orders -->|"1 : 1"| payments
+  items -->|"1 : 0..1 request"| refunds
+  users -->|"Actor / recipient"| notices
+  emails["email_outbox<br/>recipient + deduplication + delivery status"]
+  suppliers["suppliers"]
+  receipts["inventory_transactions<br/>supplier receipt reference"]
+  orders -->|"1 : many events"| emails
+  users -->|"Recipient 1 : many"| emails
+  suppliers -->|"1 : many"| products
+  suppliers -->|"1 : many receipts"| receipts
+  products -->|"1 : many inventory entries"| receipts

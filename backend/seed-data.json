@@ -1,0 +1,122 @@
+[
+  {
+    "id": "notebook",
+    "name": "Everyday Grid Notebook",
+    "description": "A5 dot-grid notebook with 160 smooth pages. Your next big idea starts here.",
+    "category": "study",
+    "price": 180,
+    "originalPrice": 220,
+    "stock": 84,
+    "badge": "Bestseller"
+  },
+  {
+    "id": "pen-set",
+    "name": "Smooth Flow Pen Set",
+    "description": "Five comfortable gel pens for lecture notes, planning and everything in between.",
+    "category": "study",
+    "price": 120,
+    "originalPrice": 150,
+    "stock": 120,
+    "badge": ""
+  },
+  {
+    "id": "backpack",
+    "name": "The Campus Backpack",
+    "description": "Lightweight everyday backpack with a padded laptop sleeve and water-resistant finish.",
+    "category": "carry",
+    "price": 1490,
+    "originalPrice": 1890,
+    "stock": 22,
+    "badge": "Student favourite"
+  },
+  {
+    "id": "headphones",
+    "name": "Focus Wireless Headphones",
+    "description": "Comfortable wireless over-ear headphones with clear sound for study sessions.",
+    "category": "tech",
+    "price": 1850,
+    "originalPrice": 2290,
+    "stock": 18,
+    "badge": "Popular"
+  },
+  {
+    "id": "bottle",
+    "name": "Stay Hydrated Bottle",
+    "description": "Reusable 750 ml stainless steel bottle. Keep water cool through a full day of classes.",
+    "category": "carry",
+    "price": 650,
+    "originalPrice": 790,
+    "stock": 36,
+    "badge": ""
+  },
+  {
+    "id": "lamp",
+    "name": "Late Night Study Lamp",
+    "description": "Rechargeable desk lamp with three light settings and a flexible neck.",
+    "category": "tech",
+    "price": 890,
+    "originalPrice": 1090,
+    "stock": 7,
+    "badge": "Low stock"
+  },
+  {
+    "id": "calculator",
+    "name": "Scientific Calculator",
+    "description": "A dependable scientific calculator for mathematics, engineering and business classes.",
+    "category": "study",
+    "price": 1190,
+    "originalPrice": 1390,
+    "stock": 24,
+    "badge": ""
+  },
+  {
+    "id": "organizer",
+    "name": "Desk Essentials Organizer",
+    "description": "A compact desk organizer that keeps pens, notes and small accessories in their place.",
+    "category": "study",
+    "price": 350,
+    "originalPrice": 450,
+    "stock": 42,
+    "badge": "New arrival"
+  },
+  {
+    "id": "usb-hub",
+    "name": "Connect USB-C Hub",
+    "description": "A compact USB-C hub with USB-A, HDMI and charging ports for your study setup.",
+    "category": "tech",
+    "price": 1290,
+    "originalPrice": 1590,
+    "stock": 5,
+    "badge": "Low stock"
+  },
+  {
+    "id": "sticky-notes",
+    "name": "Colour Pop Sticky Notes",
+    "description": "Six colours of repositionable sticky notes for revision and everyday reminders.",
+    "category": "study",
+    "price": 90,
+    "originalPrice": 120,
+    "stock": 150,
+    "badge": ""
+  },
+  {
+    "id": "bundle-starter",
+    "name": "Semester Starter Kit",
+    "description": "Start the semester sorted: grid notebook, gel pen set, sticky notes and desk organizer.",
+    "category": "bundles",
+    "price": 590,
+    "originalPrice": 740,
+    "stock": 0,
+    "badge": "Bundle & save"
+  },
+  {
+    "id": "bundle-tech",
+    "name": "Study Setup Bundle",
+    "description": "Make a focused study space with wireless headphones and a rechargeable study lamp.",
+    "category": "bundles",
+    "price": 2390,
+    "originalPrice": 2740,
+    "stock": 0,
+    "badge": "Save ৳350"
+  }
+]

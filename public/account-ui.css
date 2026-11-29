@@ -1,0 +1,133 @@
+/* Account access is separate from student/staff university membership. */
+.auth-page .auth-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 500px);
+  gap: clamp(40px, 7vw, 100px);
+  align-items: start;
+  padding-top: 62px;
+  padding-bottom: 80px;
+}
+.auth-page .auth-story { padding: 28px 0; }
+.auth-page .auth-story h1 { font-size: clamp(36px, 4vw, 54px); line-height: 1.13; margin: 20px 0 22px; }
+.auth-page .auth-story h1 span { color: var(--accent); }
+.auth-page .auth-story > p { max-width: 430px; font-size: 15px; color: var(--muted); }
+.account-access-guide { display: grid; gap: 25px; max-width: 440px; margin-top: 38px; }
+.account-access-guide article { display: flex; gap: 17px; align-items: start; }
+.account-access-guide article > span { color: var(--highlight); font-size: 11px; min-width: 34px; height: 34px; border: 1px solid var(--border); display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; }
+.account-access-guide h2 { font-size: 15px; margin: 2px 0 5px; letter-spacing: -.015em; }
+.account-access-guide p { font-size: 13px; color: var(--muted); line-height: 1.65; }
+.auth-community-note { display: flex; gap: 12px; margin-top: 34px; padding-top: 22px; border-top: 1px solid var(--border); max-width: 440px; font-size: 12px; color: var(--muted); }
+.auth-community-note > span { color: var(--accent); }
+.auth-community-note strong { font-weight: 500; color: var(--text); }
+.auth-page .auth-card { padding: 34px; border-radius: 18px; }
+.auth-page .auth-card h2 { font-size: 28px; margin-top: 11px; }
+.auth-page #auth-subtitle { font-size: 13px; margin-top: 10px; line-height: 1.65; }
+.auth-page .auth-tabs { margin-top: 26px; }
+.auth-page .auth-tabs button { min-height: 46px; }
+.auth-page .field { margin-top: 20px; }
+.auth-page .field > input, .auth-page .field > select { min-height: 48px; }
+.account-field-hint { font-size: 11px; color: var(--muted); font-weight: 400; line-height: 1.6; }
+.password-control { display: flex; align-items: stretch; border: 1px solid var(--border); border-radius: 9px; background: var(--background); overflow: hidden; }
+.password-control:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px #15151a15; }
+.auth-page .password-control input { flex: 1; width: 100%; min-width: 0; min-height: 48px; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+.password-control button { flex: none; min-width: 62px; min-height: 48px; padding: 0 12px; font-size: 12px; color: var(--muted); }
+.password-control button:hover, .password-control button[aria-pressed="true"] { color: var(--accent); }
+.auth-page .consent { align-items: start; margin-top: 22px; line-height: 1.7; }
+.auth-page .consent input { margin-top: 3px; }
+.auth-page .consent .text-link { display: inline; font-weight: 500; }
+.auth-page #auth-submit { margin-top: 24px; min-height: 48px; }
+.auth-page #auth-error, .auth-page #auth-message { margin-top: 18px; line-height: 1.65; }
+.auth-page .auth-help { margin-top: 18px; gap: 15px; flex-wrap: wrap; }
+.auth-page .auth-help button { min-height: 42px; }
+.auth-page #registration-domains { font-size: 11px; line-height: 1.65; margin-top: 16px; }
+.account-next-step { font-size: 12px; margin-top: 12px; color: var(--muted); line-height: 1.7; }
+.auth-page #sample-accounts { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border); }
+.auth-page #sample-accounts > summary, .auth-page #management-samples > summary { cursor: pointer; min-height: 44px; padding: 12px 0; }
+.auth-page #sample-accounts p { margin: 8px 0 14px; overflow-wrap: anywhere; line-height: 1.7; }
+.auth-page .demo-buttons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 14px 0; }
+.auth-page .demo-buttons > .button { width: 100%; margin: 0; min-height: 46px; font-size: 11px; padding: 10px; }
+.auth-page #management-samples { margin-top: 14px; border-top: 1px solid var(--border); padding-top: 6px; }
+.account-page .page-heading { margin-bottom: 28px; align-items: center; }
+.account-page .page-heading h1 { margin-bottom: 10px; }
+.account-page .account-identity { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 28px; border-radius: 16px; margin-bottom: 22px; }
+.account-person { display: flex; align-items: center; gap: 20px; min-width: 0; }
+.account-person > div { min-width: 0; }
+.account-avatar { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 64px; height: 64px; border-radius: 18px; background: color-mix(in srgb, var(--accent) 8%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 39%, transparent); color: var(--accent); font-size: 22px; font-weight: 650; }
+.account-person-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.account-person-heading h2 { font-size: 24px; margin: 0; }
+.account-access-badge { border: 1px solid color-mix(in srgb, var(--accent) 41%, transparent); border-radius: 99px; color: var(--accent); background: color-mix(in srgb, var(--accent) 5%, transparent); font-size: 11px; font-weight: 600; padding: 5px 11px; }
+.account-email { font-size: 13px; margin-top: 5px; overflow-wrap: anywhere; }
+.account-membership { display: flex; flex-wrap: wrap; gap: 5px 20px; margin-top: 10px; color: var(--muted); font-size: 11px; }
+.account-membership strong { font-weight: 500; color: var(--text); }
+.account-main-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 22px; }
+.account-main-grid > .panel { padding: 28px; min-width: 0; border-radius: 16px; }
+.account-workspace h2 { font-size: 23px; margin: 14px 0; }
+.account-workspace > p { font-size: 13px; margin-bottom: 22px; }
+.account-workspace .workspace-actions { margin-top: 20px; }
+.account-purchases-link { display: flex; width: fit-content; margin-top: 22px; min-height: 42px; align-items: center; }
+.account-section-heading { display: flex; justify-content: space-between; align-items: center; gap: 18px; margin-bottom: 18px; }
+.account-section-heading h2 { font-size: 21px; margin-top: 8px; }
+.account-access-detail { display: flex; justify-content: space-between; gap: 15px; padding: 14px 0; border-top: 1px solid var(--border); margin: 5px 0 15px; font-size: 12px; }
+.account-access-detail span { color: var(--muted); }
+.account-access-detail strong { font-weight: 500; }
+.account-profile .compact-form .field:first-child { margin-top: 0; }
+.account-profile .compact-form > button { margin-top: 24px; }
+.account-onboarding { padding: 28px; margin-bottom: 22px; border-radius: 16px; }
+.account-onboarding > p { font-size: 13px; max-width: 850px; }
+.account-progress { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; padding: 0; margin: 0 0 24px; gap: 24px; }
+.account-progress li { display: flex; gap: 12px; align-items: start; color: var(--muted); }
+.account-progress li > span { flex: none; display: inline-flex; width: 30px; height: 30px; border: 1px solid var(--border); border-radius: 50%; align-items: center; justify-content: center; font-size: 12px; }
+.account-progress strong { display: block; font-size: 13px; font-weight: 500; }
+.account-progress small { display: block; font-size: 11px; line-height: 1.6; margin-top: 4px; }
+.account-progress .is-complete > span { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, transparent); background: color-mix(in srgb, var(--accent) 7%, transparent); }
+.account-progress .is-complete strong, .account-progress .is-current strong { color: var(--text); }
+.account-progress .is-current > span { color: var(--highlight); border-color: color-mix(in srgb, var(--border) 50%, transparent); }
+.account-onboarding .workspace-actions { margin-top: 20px; }
+.account-updates .inbox-item:first-child { padding-top: 0; }
+.account-updates .inbox-item { padding-block: 18px; }
+.account-updates .inbox-item strong { font-size: 13px; }
+.account-updates .inbox-item p { font-size: 12px; margin-top: 5px; }
+.account-updates .inbox-item small { font-size: 10px; overflow-wrap: anywhere; }
+.account-updates .inbox-item button { display: flex; min-height: 40px; margin-top: 4px; }
+.account-addresses > p { margin-top: -8px; margin-bottom: 18px; }
+.account-addresses .inbox-item h3 { font-size: 15px; }
+.account-addresses .inbox-item p { font-size: 12px; margin-top: 6px; overflow-wrap: anywhere; }
+.account-addresses .inbox-item .workspace-actions { gap: 16px; }
+.account-addresses .workspace-actions > button { min-height: 44px; }
+.account-address-form { padding-top: 22px; border-top: 1px solid var(--border); margin-top: 20px; }
+.account-address-form h3 { font-size: 16px; }
+.account-address-form > .field { margin-top: 16px; }
+.account-page .account-announcements { margin-top: 22px; border-radius: 16px; padding: 28px; }
+@media (max-width: 1000px) {
+  .auth-page .auth-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 35px; }
+  .auth-page .auth-story h1 { font-size: 38px; }
+  .account-person { gap: 14px; }
+  .account-avatar { width: 54px; height: 54px; border-radius: 15px; font-size: 18px; }
+}
+@media (max-width: 760px) {
+  .auth-page input, .auth-page select, .account-page input, .account-page textarea { font-size: 16px; }
+  .auth-page .auth-layout { grid-template-columns: 1fr; padding-top: 28px; padding-bottom: 40px; gap: 25px; }
+  .auth-page .auth-story { padding: 0; }
+  .auth-page .auth-story h1 { margin: 12px 0; font-size: 34px; }
+  .auth-page .auth-story > p { font-size: 13px; max-width: none; }
+  .account-access-guide { display: none; }
+  .auth-community-note { margin-top: 18px; padding-top: 15px; font-size: 11px; max-width: none; }
+  .auth-page .auth-card { padding: 24px; border-radius: 14px; }
+  .auth-page .auth-card h2 { font-size: 25px; }
+  .account-page .account-identity { padding: 22px; align-items: start; }
+  .account-person { align-items: start; }
+  .account-avatar { display: none; }
+  .account-person-heading h2 { font-size: 21px; }
+  .account-membership { display: grid; gap: 6px; }
+  .account-identity > #logout { min-width: 70px; padding: 10px; font-size: 11px; }
+  .account-main-grid { grid-template-columns: 1fr; gap: 18px; }
+  .account-main-grid > .panel, .account-onboarding, .account-page .account-announcements { padding: 22px; border-radius: 14px; }
+  .account-progress { grid-template-columns: 1fr; gap: 18px; }
+  .account-section-heading h2 { font-size: 20px; }
+}
+@media (max-width: 400px) {
+  .auth-page .auth-card { padding: 20px; }
+  .auth-page .demo-buttons { grid-template-columns: 1fr; }
+  .account-page .page-heading { flex-wrap: wrap; gap: 18px; }
+  .account-page .account-identity { flex-wrap: wrap; }
+}

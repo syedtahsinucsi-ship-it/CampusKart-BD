@@ -1,0 +1,12 @@
+flowchart LR
+  home["HOME<br/>Navigation and search<br/>Hero with browse action and photo<br/>Category row and featured products<br/>Support footer"]
+  shop["CATALOGUE<br/>Heading and result count<br/>Search, sort and filters<br/>Product card grid"]
+  listing["LISTING<br/>Breadcrumb<br/>Product image and item details<br/>Reviews and related items"]
+  checkout["CHECKOUT<br/>Bag grouped by seller<br/>Contact and fulfilment fields<br/>Summary, payment and policy"]
+  seller["SELLER<br/>Status and listing summaries<br/>Orders, listings and requests tabs<br/>Order cards or listing editor"]
+  admin["ADMINISTRATION<br/>Review and catalogue navigation<br/>Selected queue and action forms"]
+  home -->|Browse| shop
+  shop -->|Select item| listing
+  listing -->|Add to bag| checkout
+  home -->|Seller access| seller
+  home -->|Administrator access| admin

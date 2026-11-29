@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#28292d" />
+    <title>Sign in or join — CampusKart BD</title>
+    <link rel="icon" href="/images/campuskart-scene-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="account-ui.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="marketplace.css">
+    <link rel="stylesheet" href="workspace-layout.css">
+    <link rel="stylesheet" href="scene-tokens.css">
+    <link rel="stylesheet" href="site-design.css">
+    <script src="common.js" defer></script>
+    <script src="market-interactions.js" defer></script>
+    <script src="auth-ui.js" defer></script>
+  </head>
+  <body data-page="login" class="auth-page">
+    <header id="site-header" class="site-header" data-scene-navigation></header>
+    <main class="container auth-layout">
+      <section class="auth-story" aria-label="Buying and selling with CampusKart">
+        <div class="auth-story-content">
+        <span class="overline">YOUR CAMPUS COMMUNITY</span>
+        <h1>Shop and sell<br><span>with your campus.</span></h1>
+        <p>Shop for the semester, pass on what you no longer need, and keep everything in one account.</p>
+        <div class="account-access-guide" aria-label="Marketplace access explained">
+          <article><span aria-hidden="true" data-icon="bag"></span><div><h2>Start as a buyer</h2><p>Browse products, place orders and track your purchases.</p></div></article>
+          <article><span aria-hidden="true" data-icon="plus"></span><div><h2>Apply to sell</h2><p>Approved sellers can also list products and manage their own orders.</p></div></article>
+          <article><span aria-hidden="true" data-icon="shield"></span><div><h2>Support when you need it</h2><p>Appointed administrators review access, seller applications and disputes.</p></div></article>
+        </div>
+        <div class="auth-community-note"><span aria-hidden="true">✓</span><p><strong>Students and university staff are welcome.</strong><br />Your university membership confirms eligibility. Your marketplace access starts as Buyer.</p></div>
+        </div>
+        <img class="auth-photo" src="images/campus-exchange.webp" alt="" width="1280" height="900">
+      </section>
+      <section class="panel auth-card" aria-labelledby="auth-title">
+        <span class="overline">CAMPUSKART ACCOUNT</span>
+        <h2 id="auth-title">Welcome back.</h2>
+        <p class="muted" id="auth-subtitle">Sign in to continue shopping or open your workspace.</p>
+        <div class="auth-tabs" aria-label="Account action">
+          <button type="button" data-auth-mode="login" class="active">Sign in</button>
+          <button type="button" data-auth-mode="register">Create account</button>
+        </div>
+        <form id="auth-form">
+          <label class="field" id="name-field" hidden>Full name<input name="name" autocomplete="name" minlength="2" maxlength="100" placeholder="Your full name" /></label>
+          <label class="field" id="classification-field" hidden>University membership<select name="classification"><option value="student">UCSI student</option><option value="staff" id="staff-option">UCSI university staff</option></select><small class="account-field-hint">For eligibility only. Both start with Buyer access.</small></label>
+          <label class="field" id="email-field">University email<input name="email" type="email" autocomplete="email" required placeholder="studentid@ucsiuniversity.edu.my" spellcheck="false" autocapitalize="none" /></label>
+          <div class="field" id="password-field">
+            <label for="auth-password">CampusKart password</label>
+            <div class="password-control"><input id="auth-password" name="password" type="password" autocomplete="current-password" minlength="8" maxlength="72" required /><button type="button" id="password-toggle" aria-controls="auth-password" aria-pressed="false" aria-label="Show password">Show</button></div>
+            <small class="account-field-hint" id="password-hint" hidden>Use at least 8 characters and a password for CampusKart.</small>
+          </div>
+          <label class="check-label consent" id="consent-field" hidden><input name="consent" type="checkbox" /><span>I agree to the <a class="text-link" href="policy.html">marketplace terms and policies</a>.</span></label>
+          <p class="error-message" id="auth-error" role="alert" hidden></p>
+          <p class="info-note" id="auth-message" role="status" hidden></p>
+          <p class="account-next-step" id="auth-next-step" hidden></p>
+          <button class="button button-primary full-width" id="auth-submit">Sign in →</button>
+        </form>
+        <div class="auth-help"><button type="button" class="text-link" data-auth-mode="resend">Resend verification</button><button type="button" class="text-link" data-auth-mode="forgot">Forgot password?</button></div>
+        <p class="small muted" id="registration-domains"></p>
+        <div id="demo-options" hidden>
+          <details id="sample-accounts"><summary class="text-link">Try a sample account</summary>
+            <p class="small muted">Local test accounts. Website password: <strong>Campus123!</strong></p>
+            <div class="demo-buttons"><button type="button" class="button button-outline" data-demo="buyer">Student buyer · Rahi Khan</button><button type="button" class="button button-outline" data-demo="seller">Student seller · Mcbeth</button><button type="button" class="button button-outline" data-demo="universityStaff">University staff buyer · Staff 1</button><button type="button" class="button button-outline" data-demo="staffSeller">University staff seller · Staff 2</button><button type="button" class="button button-outline" data-demo="maliyat">Student seller · Maliyat Kabir</button></div>
+            <p class="small muted">Staff buyer: staff1@ucsiuniversity.edu.my<br />Staff seller: staff2@ucsiuniversity.edu.my<br />These are prepared sample accounts, not real university mailboxes.</p>
+            <details id="management-samples"><summary class="text-link">Administrator sample</summary><div class="demo-buttons"><button type="button" class="button button-outline" data-demo="admin">Admin</button></div></details>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer id="site-footer" class="site-footer"></footer>
+  </body>
+</html>

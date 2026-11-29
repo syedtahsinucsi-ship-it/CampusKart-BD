@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#28292d" />
+    <title>Your bag — CampusKart BD</title>
+    <link rel="icon" href="/images/campuskart-scene-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="buyer-ui.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="marketplace.css">
+    <link rel="stylesheet" href="workspace-layout.css">
+    <link rel="stylesheet" href="scene-tokens.css">
+    <link rel="stylesheet" href="site-design.css">
+    <link rel="stylesheet" href="payment-demo.css">
+    <script src="common.js" defer></script>
+    <script src="market-interactions.js" defer></script>
+    <script src="payment-demo.js" defer></script>
+    <script src="buyer.js" defer></script>
+  </head>
+  <body class="buyer-page" data-page="cart">
+    <header id="site-header" class="site-header" data-scene-navigation></header>
+    <main class="container page-content">
+      <div class="breadcrumb">
+        <a href="shop.html">Shop</a><span>›</span><span>Your bag</span>
+      </div>
+      <div class="page-heading">
+        <div>
+          <span class="overline">Shopping bag</span>
+          <h1>Your bag</h1>
+          <p class="muted">Review your items, then choose Main Campus pickup or home delivery.</p>
+        </div>
+        <span id="cart-count" class="count-label"></span>
+      </div>
+      <div id="cart-content"><div class="skeleton-state" role="status"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><p class="scene-sr">Getting your bag ready…</p></div></div>
+      <section id="checkout-section" class="checkout-section" hidden>
+        <div class="checkout-heading">
+          <span class="overline">EASY CHECKOUT</span>
+          <h2>Checkout</h2>
+          <p>Choose delivery or pickup, then review and place your order.</p>
+        </div>
+        <div class="checkout-steps" id="checkout-steps">
+          <span class="active"><b>1</b>Delivery & details</span><i></i
+          ><span><b>2</b>Review & pay</span><i></i
+          ><span><b>3</b>Confirmed</span>
+        </div>
+        <div id="checkout-content"></div>
+      </section>
+    </main>
+    <footer id="site-footer" class="site-footer"></footer>
+  </body>
+</html>

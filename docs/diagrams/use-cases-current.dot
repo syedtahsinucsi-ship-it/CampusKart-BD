@@ -1,0 +1,23 @@
+digraph {
+  graph [rankdir=LR bgcolor="#fffaf6" margin="0.20" pad="0.30" label="CampusKart BD • use cases in the local demo" labelloc=t fontsize=25 fontname="Arial Bold" fontcolor="#28292d" nodesep=.31 ranksep=.7];
+  node [shape=box style="rounded,filled" fontname="Arial" fontsize=13 color="#6f6571" fillcolor="#f4e9e4" fontcolor="#28292d" margin=".18,.10"];
+  edge [color="#6f6571" dir=none];
+  buyer [label="Buyer" fillcolor="#dfeae2"];
+  seller [label="Approved campus seller" fillcolor="#ebe1f0"];
+  admin [label="Administrator" fillcolor="#f3ddd5"];
+  subgraph cluster_demo {
+    label="CampusKart BD"; color="#98858b"; fontname="Arial"; fontsize=15; style=rounded; margin=24;
+    node [shape=ellipse fillcolor="#ffffff"];
+    discover [label="Browse, search and filter"];
+    manage [label="Manage account and bag"];
+    order [label="Place a demo order"];
+    track [label="Track order and request support"];
+    list [label="Manage own listings"];
+    fulfil [label="Fulfil assigned orders"];
+    approve [label="Review membership and seller access"];
+    operate [label="Manage store operations and disputes"];
+  }
+  buyer -> {discover manage order track};
+  seller -> {list fulfil};
+  admin -> {approve operate};
+}

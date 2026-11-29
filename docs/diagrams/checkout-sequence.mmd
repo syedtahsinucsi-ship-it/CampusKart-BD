@@ -1,0 +1,12 @@
+flowchart LR
+  buyer["Buyer<br/>Cart + policy acknowledgement"]
+  api["POST /api/orders<br/>Approved campus account required"]
+  validate["Main Campus pickup / Home delivery<br/>Validate seller, prices and stock"]
+  transaction["Database transaction<br/>Parent + seller orders + item snapshots"]
+  stock["Stock reservation<br/>All items succeed together"]
+  result["Buyer: complete purchase<br/>Each seller: own suborder only"]
+  buyer -->|"Product IDs + quantities"| api
+  api -->|"Server checks"| validate
+  validate -->|"Calculated totals"| transaction
+  transaction -->|"Guard against overselling"| stock
+  stock -->|"JSON + in-app + queued email notices"| result

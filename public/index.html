@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#28292d">
+  <meta name="description" content="Explore new and second-hand study essentials, tech and gear from the UCSI Bangladesh Campus community.">
+  <title>CampusKart BD | Buy and sell on campus</title>
+  <link rel="icon" href="/images/campuskart-scene-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="marketplace.css">
+  <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="scene-tokens.css">
+  <link rel="stylesheet" href="site-design.css">
+  <link rel="stylesheet" href="home-scene.css">
+  <script src="common.js" defer></script>
+  <script src="market-interactions.js" defer></script>
+  <script src="buyer.js" defer></script>
+  <script src="home.js" defer></script>
+  <script src="home-scene.js" defer></script>
+</head>
+<body data-page="home" data-scene-home>
+  <header id="site-header" class="site-header" data-scene-navigation></header>
+  <main id="main-content">
+    <section class="market-scene" id="market-scene" data-tone="study" aria-labelledby="scene-title">
+      <div class="scene-wipe" aria-hidden="true" hidden></div>
+      <div class="scene-inner">
+        <div class="scene-brackets" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <div class="scene-visual">
+          <h1 class="scene-headline" id="scene-title" aria-label="Study gear">
+            <span class="scene-word" aria-hidden="true">STUDY</span>
+            <span class="scene-word" aria-hidden="true">GEAR</span>
+          </h1>
+          <div class="scene-product">
+            <div class="scene-product-motion">
+              <svg class="scene-photo" viewBox="0 0 900 900" role="img" aria-label="Scientific calculator">
+                <defs>
+                  <clipPath id="scene-cut-calculator">
+                    <path d="M155 248Q149 229 170 224L392 189Q406 186 411 198L417 243L429 239L423 205Q421 186 445 181L658 152Q671 150 675 168L786 629Q791 646 774 653Q681 677 532 681Q520 680 517 669L503 623L489 620L503 678Q510 694 497 699Q396 729 244 738Q233 739 229 724L185 514L181 486L185 471Z"/>
+                  </clipPath>
+                  <clipPath id="scene-cut-headphones">
+                    <path d="M194 407Q193 332 236 269Q305 172 408 168Q512 163 562 223Q628 274 650 363L610 376Q585 300 538 264Q504 242 455 237Q364 227 310 265Q265 295 251 355L244 412L206 432Z"/>
+                    <path d="M186 436L248 406Q248 426 278 437Q378 465 404 518Q433 572 431 625Q428 676 383 702Q320 736 249 694Q200 668 178 625Q145 566 175 517Q187 496 188 469Z"/>
+                    <path d="M600 361L662 378Q664 410 684 429Q715 459 714 515Q714 575 678 623Q641 676 584 679Q532 681 489 640Q464 616 467 571Q472 523 496 481Q517 444 551 424Q582 405 600 361Z"/>
+                  </clipPath>
+                  <clipPath id="scene-cut-backpack">
+                    <path d="M224 154Q240 119 288 82Q298 72 316 70Q366 73 421 78Q433 74 443 83L493 86Q539 86 578 105Q591 107 600 118Q637 137 657 183L645 197L653 237L659 273L657 355L660 369L656 521Q668 540 665 570L686 590L682 604L676 603Q688 624 666 639L662 654Q673 703 651 753Q633 786 612 807L595 811Q564 830 489 826Q412 826 346 806Q284 788 245 739Q226 716 227 683L256 639L248 584Q231 571 239 551Q246 540 266 551L269 529L254 468L225 475L215 460L242 438Q204 384 223 325L246 296L234 266L230 224L225 195Z"/>
+                  </clipPath>
+                </defs>
+                <image id="scene-photo-image" width="900" height="900" href="images/market-calculator.webp" clip-path="url(#scene-cut-calculator)"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="scene-actions">
+          <a class="scene-outline" id="scene-browse" href="shop.html?category=Study%20essentials">Browse</a>
+        </div>
+        <div class="scene-tabs" id="categories" role="group" aria-label="Choose a marketplace category">
+          <button type="button" data-scene-slide="study" aria-pressed="true">Study gear</button>
+          <button type="button" data-scene-slide="tech" aria-pressed="false">Tech</button>
+          <button type="button" data-scene-slide="carry" aria-pressed="false">Everyday carry</button>
+        </div>
+      </div>
+      <p class="scene-sr" role="status" id="scene-status"></p>
+    </section>
+
+    <section class="container home-steps" id="how-it-works" aria-labelledby="home-steps-title" data-reveal>
+      <div class="market-section-heading"><h2 id="home-steps-title">How it works</h2></div>
+      <ol class="home-steps-list">
+        <li><span data-icon="search" aria-hidden="true"></span><p>Browse listings from campus sellers.</p></li>
+        <li><span data-icon="bag" aria-hidden="true"></span><p>Choose free pickup or eligible delivery.</p></li>
+        <li><span data-icon="pin" aria-hidden="true"></span><p>Collect on campus or track your delivery.</p></li>
+      </ol>
+    </section>
+
+    <section class="container home-featured" aria-labelledby="finds-title" data-reveal>
+      <div class="market-section-heading"><h2 id="finds-title">Featured finds</h2><a class="market-link" href="shop.html" id="home-browse-picks">Browse all</a></div>
+      <div class="market-pick-tabs" role="group" aria-label="Select a collection">
+        <button type="button" data-collection="featured" aria-pressed="true">Campus picks</button>
+        <button type="button" data-collection="budget" aria-pressed="false">Under ৳500</button>
+        <button type="button" data-collection="newest" aria-pressed="false">Just listed</button>
+      </div>
+      <div id="home-products" class="product-grid" aria-live="polite"><div class="skeleton-state" role="status"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><p class="scene-sr">Loading listings…</p></div></div>
+    </section>
+
+    <section class="container home-sell" aria-labelledby="home-sell-title" data-reveal>
+      <div><h2 id="home-sell-title">Pass it on.</h2><p>Give your spare gear a second life on campus.</p></div>
+      <a href="seller.html" class="scene-outline">Sell an item</a>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+</body>
+</html>

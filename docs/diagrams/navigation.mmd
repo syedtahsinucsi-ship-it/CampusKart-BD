@@ -1,0 +1,20 @@
+flowchart LR
+  home["Home<br/>Overview • categories • picks"]
+  shop["Catalogue<br/>Search • filters • favourites"]
+  listing["Product page<br/>Details • stock • reviews"]
+  bag["Bag and checkout"]
+  orders["Orders<br/>Tracking • help"]
+  login["Sign in / register"]
+  account["Account settings<br/>Membership • updates"]
+  seller["Seller workspace<br/>Listings • fulfilment"]
+  admin["Administration<br/>Access • disputes • operations"]
+  help["Help, policies and about"]
+  home -->|Browse| shop
+  shop -->|Select item| listing
+  listing -->|Add to bag| bag
+  bag -->|Place order| orders
+  home -->|Sign in| login
+  login -->|Account access| account
+  account -->|Approved seller| seller
+  account -->|Administrator| admin
+  home -->|Footer| help

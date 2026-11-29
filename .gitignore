@@ -1,0 +1,13 @@
+node_modules/
+data/
+work/
+.env
+.env.*.local
+*.log
+.DS_Store
+backups/
+
+# Keep private mail settings and generated Python caches out of source control.
+.env.*
+!.env.example
+__pycache__/

@@ -1,0 +1,478 @@
+[
+  {
+    "id": "demo-listing-pastel-highlighters",
+    "name": "Pastel Highlighter Set",
+    "description": "Five soft-colour chisel tips for marking lecture notes and printed readings.",
+    "category": "study",
+    "price": 190,
+    "originalPrice": 240,
+    "stock": 38,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-ruled-index-cards",
+    "name": "Ruled Revision Cards",
+    "description": "Two sizes of lined cards for flashcards, formulas and short presentation prompts.",
+    "category": "study",
+    "price": 110,
+    "originalPrice": 0,
+    "stock": 55,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-a4-ring-binder",
+    "name": "A4 Ring Binder with Dividers",
+    "description": "A ring binder with tabbed dividers for keeping handouts and assignments in subject order.",
+    "category": "study",
+    "price": 320,
+    "originalPrice": 0,
+    "stock": 24,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-academic-planner",
+    "name": "Undated Academic Planner",
+    "description": "A reusable-format planner with weekly spreads, deadline pages and a plain green cover.",
+    "category": "study",
+    "price": 460,
+    "originalPrice": 540,
+    "stock": 22,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-geometry-set",
+    "name": "Drawing and Geometry Set",
+    "description": "A classroom drafting set with compass, protractor, ruler and clear set squares.",
+    "category": "study",
+    "price": 240,
+    "originalPrice": 0,
+    "stock": 30,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-intro-statistics",
+    "name": "Introductory Statistics Textbook",
+    "description": "A second-hand course text covering descriptive statistics, probability and basic inference. The sample copy has light notes.",
+    "category": "study",
+    "price": 720,
+    "originalPrice": 0,
+    "stock": 4,
+    "condition": "used",
+    "sellerId": "demo-seller-two",
+    "fulfillmentOptions": [
+      "pickup"
+    ]
+  },
+  {
+    "id": "demo-listing-intro-accounting",
+    "name": "Principles of Accounting Textbook",
+    "description": "A second-hand introduction to ledgers, financial statements and adjusting entries. The sample cover shows shelf wear.",
+    "category": "study",
+    "price": 780,
+    "originalPrice": 0,
+    "stock": 3,
+    "condition": "used",
+    "sellerId": "demo-seller-two",
+    "fulfillmentOptions": [
+      "pickup"
+    ]
+  },
+  {
+    "id": "demo-listing-intro-programming",
+    "name": "Introduction to Programming Textbook",
+    "description": "An introductory course book covering variables, loops, functions and practice problems.",
+    "category": "study",
+    "price": 850,
+    "originalPrice": 0,
+    "stock": 5,
+    "condition": "like_new",
+    "sellerId": "demo-seller-two",
+    "fulfillmentOptions": [
+      "pickup"
+    ]
+  },
+  {
+    "id": "demo-listing-braided-usb-c-cable",
+    "name": "Braided USB-C Charging Cable",
+    "description": "A one-metre USB-C to USB-C charging and data cable with a braided jacket.",
+    "category": "tech",
+    "price": 340,
+    "originalPrice": 0,
+    "stock": 26,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-dual-port-charger",
+    "name": "Dual-Port USB-C Wall Charger",
+    "description": "A compact two-port USB-C wall charger with a two-pin plug for compatible sockets.",
+    "category": "tech",
+    "price": 950,
+    "originalPrice": 0,
+    "stock": 15,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-wireless-mouse",
+    "name": "Compact Wireless Mouse",
+    "description": "A quiet three-button mouse with a USB receiver for laptop and desktop use.",
+    "category": "tech",
+    "price": 670,
+    "originalPrice": 790,
+    "stock": 19,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-pocket-power-bank",
+    "name": "Pocket Power Bank",
+    "description": "A slim 10,000 mAh power bank for topping up a phone between classes.",
+    "category": "tech",
+    "price": 1320,
+    "originalPrice": 1590,
+    "stock": 12,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-foldable-laptop-stand",
+    "name": "Foldable Laptop Stand",
+    "description": "An adjustable aluminium stand with padded contact points that folds flat for storage.",
+    "category": "tech",
+    "price": 740,
+    "originalPrice": 0,
+    "stock": 11,
+    "condition": "new",
+    "sellerId": "demo-seller-two",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-compact-keyboard",
+    "name": "Compact Wireless Keyboard",
+    "description": "A compact wireless keyboard with low-profile keys and an illustrated layout.",
+    "category": "tech",
+    "price": 1490,
+    "originalPrice": 0,
+    "stock": 6,
+    "condition": "like_new",
+    "sellerId": "demo-seller-two",
+    "fulfillmentOptions": [
+      "pickup"
+    ]
+  },
+  {
+    "id": "demo-listing-wired-usb-c-earbuds",
+    "name": "Wired USB-C Earbuds",
+    "description": "Lightweight wired earbuds with an inline microphone for USB-C devices that support digital audio.",
+    "category": "tech",
+    "price": 490,
+    "originalPrice": 0,
+    "stock": 28,
+    "condition": "new",
+    "sellerId": "demo-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-usb-flash-drive",
+    "name": "32 GB USB Flash Drive",
+    "description": "A capped USB-A flash drive for moving slides, documents and coursework.",
+    "category": "tech",
+    "price": 390,
+    "originalPrice": 0,
+    "stock": 32,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-canvas-tote",
+    "name": "Canvas Library Tote",
+    "description": "An oatmeal canvas tote with olive handles and space for study supplies or small shopping trips.",
+    "category": "carry",
+    "price": 370,
+    "originalPrice": 0,
+    "stock": 21,
+    "condition": "new",
+    "sellerId": "demo-seller-two",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-padded-laptop-sleeve",
+    "name": "Padded 13-inch Laptop Sleeve",
+    "description": "A zipped teal sleeve with a soft lining for most 13-inch laptops.",
+    "category": "carry",
+    "price": 710,
+    "originalPrice": 850,
+    "stock": 14,
+    "condition": "new",
+    "sellerId": "demo-seller-two",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-insulated-travel-mug",
+    "name": "Insulated Travel Mug",
+    "description": "A stainless steel travel mug with a green sipping lid for the trip to campus.",
+    "category": "carry",
+    "price": 590,
+    "originalPrice": 0,
+    "stock": 18,
+    "condition": "new",
+    "sellerId": "demo-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-compact-umbrella",
+    "name": "Compact Folding Umbrella",
+    "description": "A folding campus umbrella with a wrist strap and a compact profile for bag storage.",
+    "category": "carry",
+    "price": 420,
+    "originalPrice": 0,
+    "stock": 25,
+    "condition": "new",
+    "sellerId": "demo-seller-two",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-canvas-pencil-case",
+    "name": "Canvas Pencil Case",
+    "description": "A rust-coloured zip pouch sized for pens, pencils and small stationery.",
+    "category": "carry",
+    "price": 220,
+    "originalPrice": 0,
+    "stock": 33,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-campus-lunch-box",
+    "name": "Compact Lunch Box",
+    "description": "A reusable plastic lunch box with a clip lid for carrying a light meal to class.",
+    "category": "carry",
+    "price": 450,
+    "originalPrice": 0,
+    "stock": 17,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-id-card-lanyard",
+    "name": "Lanyard with ID Holder",
+    "description": "A red fabric lanyard with a detachable clear holder for a campus ID.",
+    "category": "carry",
+    "price": 130,
+    "originalPrice": 0,
+    "stock": 46,
+    "condition": "new",
+    "sellerId": "demo-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-packable-shopper",
+    "name": "Packable Reusable Shopper",
+    "description": "A lightweight reusable bag that folds into its own matching pouch.",
+    "category": "carry",
+    "price": 170,
+    "originalPrice": 0,
+    "stock": 25,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-tabbed-document-sleeves",
+    "name": "Tabbed Document Sleeves",
+    "description": "Translucent sleeves with lettered tabs for sorting handouts and coursework.",
+    "category": "study",
+    "price": 160,
+    "originalPrice": 0,
+    "stock": 37,
+    "condition": "new",
+    "sellerId": "demo-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-mechanical-pencil",
+    "name": "Mechanical Pencil and Refills",
+    "description": "A 0.5 mm mechanical pencil with a matching tube of graphite refills.",
+    "category": "study",
+    "price": 190,
+    "originalPrice": 0,
+    "stock": 35,
+    "condition": "new",
+    "sellerId": "demo-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-a4-sketchbook",
+    "name": "A4 Spiral Sketchbook",
+    "description": "A plain-cover spiral sketchbook with unruled pages for diagrams and design work.",
+    "category": "study",
+    "price": 340,
+    "originalPrice": 0,
+    "stock": 23,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-steel-clipboard",
+    "name": "Steel Clip A4 Clipboard",
+    "description": "A stiff A4 writing board with a metal clip for note-taking away from a desk.",
+    "category": "study",
+    "price": 260,
+    "originalPrice": 0,
+    "stock": 22,
+    "condition": "new",
+    "sellerId": "demo-seller-two",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-cable-organizer-pouch",
+    "name": "Cable Organizer Pouch",
+    "description": "A zippered pouch with elastic loops and an internal pocket for chargers and adapters.",
+    "category": "carry",
+    "price": 390,
+    "originalPrice": 0,
+    "stock": 16,
+    "condition": "new",
+    "sellerId": "demo-university-staff-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-reusable-earplugs",
+    "name": "Reusable Silicone Earplugs",
+    "description": "A pair of soft silicone earplugs with a compact case for quiet study sessions.",
+    "category": "carry",
+    "price": 210,
+    "originalPrice": 0,
+    "stock": 30,
+    "condition": "new",
+    "sellerId": "demo-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-rechargeable-pocket-fan",
+    "name": "Rechargeable Pocket Fan",
+    "description": "A handheld rechargeable fan with a circular grille and compact grip.",
+    "category": "tech",
+    "price": 690,
+    "originalPrice": 0,
+    "stock": 13,
+    "condition": "new",
+    "sellerId": "demo-seller-two",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  },
+  {
+    "id": "demo-listing-clip-reading-light",
+    "name": "Clip-On Reading Light",
+    "description": "A rechargeable reading light with a flexible neck for a book or desk edge.",
+    "category": "tech",
+    "price": 460,
+    "originalPrice": 0,
+    "stock": 19,
+    "condition": "new",
+    "sellerId": "demo-seller",
+    "fulfillmentOptions": [
+      "pickup",
+      "delivery"
+    ]
+  }
+]

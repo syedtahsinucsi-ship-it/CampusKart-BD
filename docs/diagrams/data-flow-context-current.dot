@@ -1,0 +1,15 @@
+digraph {
+  graph [rankdir=LR bgcolor="#fffaf6" margin="0.2" pad="0.32" label="CampusKart BD • context diagram" labelloc=t fontsize=24 fontname="Arial Bold" fontcolor="#28292d" nodesep=.5 ranksep=1.45];
+  node [shape=box style="rounded,filled" fontname="Arial" fontsize=14 color="#6f6571" fillcolor="#f4e9e4" fontcolor="#28292d" margin=".23,.13"];
+  edge [fontname="Arial" fontsize=11 color="#6f6571" fontcolor="#382c30"];
+  buyer [label="Buyer" fillcolor="#dfeae2"];
+  seller [label="Approved campus seller" fillcolor="#ebe1f0"];
+  admin [label="Administrator" fillcolor="#f3ddd5"];
+  app [shape=ellipse label="0\nCampusKart BD\nlocal prototype" fillcolor="#ffffff"];
+  buyer -> app [label="Search, account data,\nbag and checkout choices"];
+  app -> buyer [label="Listings, confirmation,\norder tracking"];
+  seller -> app [label="Listing and fulfilment updates"];
+  app -> seller [label="Assigned order and stock records"];
+  admin -> app [label="Approval and operational updates"];
+  app -> admin [label="Review queues and reports"];
+}

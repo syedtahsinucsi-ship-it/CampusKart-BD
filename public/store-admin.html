@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#28292d" />
+    <meta
+      name="description"
+      content="CampusKart BD administration. Manage products, inventory, orders, and Main Campus pickup."
+    />
+    <title>Store operations · CampusKart BD</title>
+    <link rel="icon" href="/images/campuskart-scene-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="seller.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="marketplace.css">
+    <link rel="stylesheet" href="workspace-layout.css">
+    <link rel="stylesheet" href="scene-tokens.css">
+    <link rel="stylesheet" href="site-design.css">
+    <script src="common.js" defer></script>
+    <script src="market-interactions.js" defer></script>
+    <script src="store-admin.js" defer></script>
+  </head>
+  <body class="seller-body">
+    <div id="seller-app" aria-live="polite">
+      <div class="seller-loading">
+        <span class="seller-spinner"></span>
+        <p>Opening your workspace…</p>
+      </div>
+    </div>
+    <dialog
+      id="seller-dialog"
+      class="seller-dialog"
+      aria-labelledby="dialog-title"
+    ></dialog>
+  </body>
+</html>

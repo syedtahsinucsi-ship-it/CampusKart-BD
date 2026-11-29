@@ -1,0 +1,33 @@
+digraph {
+  graph [rankdir=LR bgcolor="#fffaf6" margin="0.2" pad="0.30" label="CampusKart BD • level 1 data flows" labelloc=t fontsize=24 fontname="Arial Bold" fontcolor="#28292d" nodesep=.39 ranksep=.95];
+  node [shape=box style="rounded,filled" fontname="Arial" fontsize=12 color="#6f6571" fillcolor="#ffffff" fontcolor="#28292d" margin=".16,.1"];
+  edge [fontname="Arial" fontsize=10 color="#6f6571" fontcolor="#382c30"];
+  { rank=same; buyer; seller; admin; }
+  buyer [label="Buyer" fillcolor="#dfeae2"];
+  seller [label="Campus seller" fillcolor="#ebe1f0"];
+  admin [label="Administrator" fillcolor="#f3ddd5"];
+  { rank=same; accounts; catalogue; checkout; fulfilment; }
+  accounts [label="1. Manage accounts"];
+  catalogue [label="2. Manage catalogue"];
+  checkout [label="3. Place order and simulate payment"];
+  fulfilment [label="4. Manage fulfilment"];
+  { rank=same; users; products; orders; payments; }
+  node [shape=cylinder fillcolor="#f1e6e1"];
+  users [label="Users and access"];
+  products [label="Products and stock"];
+  orders [label="Orders and fulfilments"];
+  payments [label="Payment records"];
+  buyer -> accounts [dir=both label="Registration and session"];
+  buyer -> catalogue [dir=both label="Filters and listing results"];
+  buyer -> checkout [dir=both label="Fulfilment and payment choices"];
+  seller -> catalogue [label="Listing edits"];
+  seller -> fulfilment [dir=both label="Assigned orders and updates"];
+  admin -> accounts [label="Access decisions"];
+  admin -> fulfilment [dir=both label="Operational review"];
+  accounts -> users [dir=both label="Membership and role"];
+  catalogue -> products [dir=both label="Product details"];
+  checkout -> products [dir=both label="Availability and stock"];
+  checkout -> orders [label="Confirmed order"];
+  checkout -> payments [label="Demo result"];
+  fulfilment -> orders [dir=both label="Order and status"];
+}
