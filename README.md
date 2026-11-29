@@ -1,3 +1,7 @@
+
+                                                   
+                                                         **Project author** · Syed Tahsin Islam
+
 # CampusKart BD
 
 CampusKart BD is an independent BIB3214 E-Commerce project for the UCSI Bangladesh Campus community. Members can browse and save listings, buy from multiple campus sellers, track fulfilment, and request help with orders. The storefront includes an interactive landing showcase, live search suggestions, collections, catalogue filters that stay in the URL, grid and list browsing, a bag preview, and zoom and share controls on listings. Approved sellers manage their listings and fulfilments. Administrators review membership, seller access, and marketplace disputes.
